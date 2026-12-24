@@ -63,5 +63,9 @@ A box of coins locked with a 3-digit lock.
 - Before class, print the transparency pair (`ספרה 3: 1`) and the Effi page; check true size (print at 100%) and alignment.
 - Decide on the extra tabs.
 
-## Git
-- This folder is currently **not a git repository** (older history mentioned `84b6e0a` and `1c6f4e8` on another machine). Copy the folder or `git init` to keep versions.
+## Backup & link
+- **Backup:** private GitHub repo `Moran-Baruch/cyphers` (branch `main`). Commit and push after changes.
+- **Link for the classroom (no login):** secret gist `ab2feb0d4eda54fb64240bd043f913df` (file `index.html`), shown as a web page via githack:
+  https://gist.githack.com/Moran-Baruch/ab2feb0d4eda54fb64240bd043f913df/raw/index.html
+  githack shows a one-time "One more step" notice; click "Open the page". After changing the site, update the gist too: `gh gist edit ab2feb0d4eda54fb64240bd043f913df index.html` (githack may take a few minutes to show the new version).
+- The user wants the site reachable **only by link**: never make the repo public or turn on GitHub Pages.
